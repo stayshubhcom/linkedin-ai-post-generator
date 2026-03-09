@@ -1,0 +1,4 @@
+.env
+.venv/
+.github/
+linkedin_session.json

@@ -1,0 +1,12 @@
+openai
+playwright
+requests
+beautifulsoup4
+pydantic
+psycopg2-binary
+python-dotenv
+pillow
+aiohttp
+lxml
+numpy
+jinja2
